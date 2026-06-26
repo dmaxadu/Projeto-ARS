@@ -1,0 +1,21 @@
+# Credenciais — NUNCA commitar
+.env
+*.session
+
+# Dados brutos (privacidade + tamanho)
+data/raw/*
+!data/raw/.gitkeep
+
+# Saídas geradas automaticamente
+data/processed/*
+!data/processed/.gitkeep
+data/output/*
+!data/output/.gitkeep
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
